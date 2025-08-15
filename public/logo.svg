@@ -1,0 +1,71 @@
+<svg width="140" height="50" viewBox="0 0 140 50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Blue gradient for main elements -->
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c5aa0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gold gradient for accents -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffed4e;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Text gradient -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2c5aa0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3498db;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2c5aa0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Car icon -->
+  <g transform="translate(5, 8)">
+    <!-- Car body -->
+    <path d="M2 20 L8 16 L18 14 L28 14 L38 16 L44 20 L46 24 L44 28 L2 28 Z" 
+          fill="url(#blueGradient)" stroke="none"/>
+    
+    <!-- Car roof -->
+    <path d="M8 16 L12 10 L32 10 L36 16" 
+          fill="url(#blueGradient)" stroke="none"/>
+    
+    <!-- Windows -->
+    <path d="M10 15 L13 12 L31 12 L34 15" 
+          fill="#ffffff" stroke="none" opacity="0.9"/>
+    
+    <!-- Front wheel -->
+    <circle cx="12" cy="26" r="4" fill="url(#goldGradient)" stroke="#2c5aa0" stroke-width="0.5"/>
+    <circle cx="12" cy="26" r="2" fill="#2c5aa0"/>
+    
+    <!-- Rear wheel -->
+    <circle cx="32" cy="26" r="4" fill="url(#goldGradient)" stroke="#2c5aa0" stroke-width="0.5"/>
+    <circle cx="32" cy="26" r="2" fill="#2c5aa0"/>
+    
+    <!-- Headlight -->
+    <circle cx="43" cy="21" r="1.5" fill="#ffd700"/>
+    
+    <!-- Front grille lines -->
+    <line x1="42" y1="19" x2="42" y2="23" stroke="#2c5aa0" stroke-width="0.5"/>
+    <line x1="43.5" y1="19.5" x2="43.5" y2="22.5" stroke="#2c5aa0" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Company name -->
+  <g transform="translate(55, 0)">
+    <!-- "AUTO" text -->
+    <text x="0" y="20" font-family="Quicksand, Arial, sans-serif" font-size="16" font-weight="800" fill="url(#textGradient)">AUTO</text>
+    
+    <!-- "KENYA" text -->
+    <text x="0" y="36" font-family="Quicksand, Arial, sans-serif" font-size="12" font-weight="600" fill="url(#goldGradient)">KENYA</text>
+    
+    <!-- Tagline -->
+    <text x="0" y="46" font-family="Quicksand, Arial, sans-serif" font-size="6" font-weight="500" fill="#666" opacity="0.8">RENTAL • SALES • SERVICE</text>
+  </g>
+  
+  <!-- Decorative speed lines -->
+  <g opacity="0.6">
+    <line x1="50" y1="15" x2="54" y2="15" stroke="#ffd700" stroke-width="1" opacity="0.8"/>
+    <line x1="50" y1="18" x2="53" y2="18" stroke="#ffd700" stroke-width="1" opacity="0.6"/>
+    <line x1="50" y1="21" x2="52" y2="21" stroke="#ffd700" stroke-width="1" opacity="0.4"/>
+  </g>
+</svg>
